@@ -1,0 +1,9 @@
+.venv/
+pycache/
+*.py[oc]
+build/
+dist/
+*.egg-info
+.env
+.vscode/
+storage.txt
